@@ -1,5 +1,4 @@
-# devops-task-2-jenkins
-Simple Jenkins Pipeline for CI/CD using Docker
+
 # DevOps Task 2 - Jenkins CI/CD Pipeline using Docker
 
 ## Project Overview
